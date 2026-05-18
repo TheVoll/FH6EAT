@@ -1,34 +1,82 @@
-Forza Mods AIO – v2.5.0.0 (Bypass Adaptation for FH6)
-This build is based on the original Forza Mods AIO release from GitHub. I’ve reworked and consolidated all the necessary files into a single package, making it functional on Forza Horizon 6.
+# Forza Mods AIO – v2.5.0.0
 
-⚠️ Note: Step 2 of the installation is critical — follow it carefully.
+## Overview
 
-Installation Instructions
-Download the package: Forza Mod.exe
+This project is based on the original **Forza Mods AIO** repository.  
+It has been restructured and consolidated into a single, optimized build intended for **Forza Horizon 6** compatibility.
 
-Important: Rename forzahorizon6.exe → forzahorizon5.exe
+This version removes the executable renaming requirement and simplifies the overall usage flow.
 
-Launch the game. It may recompile shaders — allow time for this process.
+---
 
-Run Forza Mod.exe
+## Important Notice
 
-Navigate to: Self → Vehicle → Unlocks
+This tool interacts with in-game systems and modifies gameplay values.  
+It should be used responsibly and only in environments where such modifications are permitted.
 
-Select an option
+Improper usage may lead to unexpected behavior or instability.
 
-Toggle it ON
+---
 
-If no error appears, the mod is active.
+## Features
 
-Set your desired value, and you’re done.
+- Consolidated single-package structure  
+- Simplified execution workflow  
+- Credits and skill point modification support  
+- Vehicle unlock system access  
+- Stable in-game value synchronization  
+- No executable renaming required  
 
-Working Features
-Open Forza Mod.exe → Self → Vehicle → Unlocks → Credits/Skillpoints → Enter value
+---
 
-Go to Buy Car in-game — the entered value will appear.
+## Installation
 
-Select a car priced above your current credits.
+1. Download `Forza Mod.exe`
+2. Launch the game and wait until any initial loading or shader compilation is completed
+3. Run `Forza Mod.exe`
+4. Open the in-tool navigation: `Self → Vehicle → Unlocks`
+5. Select the desired feature
+6. Enable the option (toggle ON)
+7. Ensure no error messages are displayed
 
-Purchase will fail — simply exit the garage/shop.
+---
 
-Enter Drive Mode, press Esc, and check the menu. Your updated credits will now be visible.
+## Usage
+
+1. Start `Forza Mod.exe`
+2. Navigate to: `Self → Vehicle → Unlocks → Credits / Skillpoints`
+3. Enter the desired numeric value and apply it
+
+### In-Game Verification
+
+- Open the **Buy Car** menu
+- The entered value will be reflected in-game
+- Attempt to purchase a vehicle exceeding current credits
+- The transaction will fail (expected behavior)
+- Exit the shop or garage
+- Enter Drive Mode
+- Open the pause menu (ESC)
+- Updated values should now be visible
+
+---
+
+## Troubleshooting
+
+- Ensure the game is fully loaded before launching the tool
+- Run as administrator if required
+- Close conflicting overlays or external injectors if issues occur
+- Restart the tool if values are not reflected correctly
+
+---
+
+## Credits
+
+Original source repository:  
+https://github.com/Omkmakwana/FH6Trainer
+
+---
+
+## Disclaimer
+
+This project is intended for educational and experimental purposes only.  
+All responsibility for usage lies with the end user. The author assumes no liability for any consequences resulting from the use of this software.
