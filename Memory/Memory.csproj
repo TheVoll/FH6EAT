@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Platforms>AnyCPU;x64</Platforms>
+    <AssemblyName>Memory</AssemblyName>
+    <RootNamespace>Memory</RootNamespace>
+    <Version>1.0.0.0</Version>
+    <Authors>Voll</Authors>
+    <Company>Voll</Company>
+    <Product>Memory</Product>
+    <Description>Process memory manipulation library by Voll</Description>
+    <SupportedOSPlatform>windows</SupportedOSPlatform>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,97 @@
+<mah:MetroWindow x:Class="Forza_Mods_AIO.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:mah="http://metro.mahapps.com/winfx/xaml/controls"
+        Title="Forza Mods EDR by Voll" 
+        Height="750" Width="1100"
+        WindowStartupLocation="CenterScreen"
+        GlowBrush="{DynamicResource MahApps.Brushes.Accent}"
+        BorderThickness="1"
+        ResizeMode="CanResizeWithGrip"
+        TitleCharacterCasing="Normal">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="220"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Sidebar Navigation -->
+        <Border Grid.Column="0" Background="#1A1A2E" BorderBrush="#2A2A4A" BorderThickness="0,0,1,0">
+            <DockPanel>
+                <!-- Header -->
+                <StackPanel DockPanel.Dock="Top" Margin="15,15,15,10">
+                    <TextBlock Text="Forza Mods EDR" FontSize="18" FontWeight="Bold" Foreground="#00D4FF" HorizontalAlignment="Center"/>
+                    <TextBlock Text="by Voll" FontSize="12" Foreground="#888" HorizontalAlignment="Center" Margin="0,2,0,0"/>
+                    <TextBlock Text="v2.5.0.0" FontSize="10" Foreground="#555" HorizontalAlignment="Center" Margin="0,2,0,8"/>
+                    
+                    <!-- Attach Button -->
+                    <Button x:Name="AttachButton" Content="🎮 Attach to Game" Click="AttachButton_Click"
+                            Background="#0078D7" Foreground="White" FontWeight="SemiBold"
+                            Padding="8,6" Margin="0,4" BorderThickness="0"
+                            Cursor="Hand"/>
+                    
+                    <TextBlock x:Name="GameStatusText" Text="No game detected" 
+                               FontSize="10" Foreground="#F0A030" HorizontalAlignment="Center" Margin="0,4,0,8"
+                               TextWrapping="Wrap" TextAlignment="Center"/>
+                    
+                    <Separator Background="#2A2A4A" Margin="0,4"/>
+                </StackPanel>
+
+                <!-- Navigation List -->
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <ListBox x:Name="NavListBox" SelectionChanged="NavListBox_SelectionChanged"
+                             Background="Transparent" BorderThickness="0" Padding="8,0">
+                        <ListBox.ItemContainerStyle>
+                            <Style TargetType="ListBoxItem">
+                                <Setter Property="Foreground" Value="#CCC"/>
+                                <Setter Property="Padding" Value="12,8"/>
+                                <Setter Property="Margin" Value="0,1"/>
+                                <Setter Property="Cursor" Value="Hand"/>
+                                <Setter Property="Template">
+                                    <Setter.Value>
+                                        <ControlTemplate TargetType="ListBoxItem">
+                                            <Border x:Name="Bd" Background="Transparent" CornerRadius="6" Padding="{TemplateBinding Padding}">
+                                                <ContentPresenter/>
+                                            </Border>
+                                            <ControlTemplate.Triggers>
+                                                <Trigger Property="IsMouseOver" Value="True">
+                                                    <Setter TargetName="Bd" Property="Background" Value="#2A2A4A"/>
+                                                </Trigger>
+                                                <Trigger Property="IsSelected" Value="True">
+                                                    <Setter TargetName="Bd" Property="Background" Value="#0078D7"/>
+                                                    <Setter Property="Foreground" Value="White"/>
+                                                </Trigger>
+                                            </ControlTemplate.Triggers>
+                                        </ControlTemplate>
+                                    </Setter.Value>
+                                </Setter>
+                            </Style>
+                        </ListBox.ItemContainerStyle>
+
+                        <ListBoxItem Content="ℹ️  AIO Info" Tag="AioInfo"/>
+                        <ListBoxItem Content="🚗  Self / Vehicle" Tag="SelfVehicle"/>
+                        <ListBoxItem Content="🏎️  Car" Tag="Car"/>
+                        <ListBoxItem Content="📷  Camera" Tag="Camera"/>
+                        <ListBoxItem Content="🎨  Customization" Tag="Customization"/>
+                        <ListBoxItem Content="🌍  Environment" Tag="Environment"/>
+                        <ListBoxItem Content="🔧  Handling" Tag="Handling"/>
+                        <ListBoxItem Content="⚙️  Misc" Tag="Misc"/>
+                        <ListBoxItem Content="📸  Photomode" Tag="Photomode"/>
+                        <ListBoxItem Content="🔩  Tuning" Tag="Tuning"/>
+                        <ListBoxItem Content="🔓  Unlocks" Tag="Unlocks"/>
+                        <ListBoxItem Content="🏪  Autoshow" Tag="Autoshow"/>
+                        <ListBoxItem Content="🔍  Search" Tag="Search"/>
+                        <ListBoxItem Content="⚙️  Settings" Tag="Settings"/>
+                        <ListBoxItem Content="📄  About" Tag="About"/>
+                    </ListBox>
+                </ScrollViewer>
+            </DockPanel>
+        </Border>
+
+        <!-- Content Area -->
+        <Border Grid.Column="1" Background="#16213E">
+            <Frame x:Name="ContentFrame" NavigationUIVisibility="Hidden"/>
+        </Border>
+    </Grid>
+</mah:MetroWindow>

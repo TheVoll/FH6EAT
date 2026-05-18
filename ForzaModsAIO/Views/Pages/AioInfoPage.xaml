@@ -1,0 +1,51 @@
+<Page x:Class="Forza_Mods_AIO.Views.Pages.AioInfoPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="AIO Info" Background="#16213E">
+    <ScrollViewer Padding="30">
+        <StackPanel>
+            <TextBlock Text="Forza Mods EDR" FontSize="32" FontWeight="Bold" Foreground="#00D4FF" Margin="0,0,0,5"/>
+            <TextBlock Text="Created by Voll" FontSize="16" Foreground="#AAA" Margin="0,0,0,20"/>
+            <TextBlock Text="v2.5.0.0" FontSize="14" Foreground="#666" Margin="0,0,0,30"/>
+
+            <Border Background="#1A1A2E" CornerRadius="10" Padding="20" Margin="0,0,0,15">
+                <StackPanel>
+                    <TextBlock Text="📋 How to Use" FontSize="18" FontWeight="SemiBold" Foreground="White" Margin="0,0,0,10"/>
+                    <TextBlock TextWrapping="Wrap" Foreground="#BBB" LineHeight="24">
+                        1. Launch Forza Horizon 6, Forza Horizon 5 or Forza Horizon 4&#x0a;
+                        2. Click "Attach to Game" in the sidebar&#x0a;
+                        3. Navigate to the feature you want to use&#x0a;
+                        4. Toggle cheats on/off as needed&#x0a;&#x0a;
+                        Note: Some features require scanning first. The tool will scan for memory patterns automatically.
+                    </TextBlock>
+                </StackPanel>
+            </Border>
+
+            <Border Background="#1A1A2E" CornerRadius="10" Padding="20" Margin="0,0,0,15">
+                <StackPanel>
+                    <TextBlock Text="⚡ Features" FontSize="18" FontWeight="SemiBold" Foreground="White" Margin="0,0,0,10"/>
+                    <TextBlock TextWrapping="Wrap" Foreground="#BBB" LineHeight="24">
+                        • Car Physics (Speed, Acceleration, Gravity, No Clip)&#x0a;
+                        • Camera Mods (Remove Limiters, Custom FOV)&#x0a;
+                        • Visual Customization (Glowing Paint, Headlights, LOD)&#x0a;
+                        • Environment (Sun Color, Time Control)&#x0a;
+                        • Misc (Name Change, Score Multipliers, Time Scales)&#x0a;
+                        • Photo Mode (No Clip, No Height Limits, Enhanced Zoom)&#x0a;
+                        • Tuning (Live Tuning Parameter Editing)&#x0a;
+                        • Unlocks (Credits, XP, Wheelspins, Skill Points)&#x0a;
+                        • SQL Autoshow Queries&#x0a;
+                        • Global Hotkey Support
+                    </TextBlock>
+                </StackPanel>
+            </Border>
+
+            <Border Background="#1A1A2E" CornerRadius="10" Padding="20">
+                <StackPanel>
+                    <TextBlock Text="👤 Credits" FontSize="18" FontWeight="SemiBold" Foreground="White" Margin="0,0,0,10"/>
+                    <TextBlock Text="Developer: Voll" Foreground="#00D4FF" FontSize="16" FontWeight="Bold"/>
+                    <TextBlock Text="All rights reserved © 2026 Voll" Foreground="#888" Margin="0,5,0,0"/>
+                </StackPanel>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</Page>

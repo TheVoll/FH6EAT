@@ -1,0 +1,30 @@
+<Page x:Class="Forza_Mods_AIO.Views.Pages.CustomizationPage" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mah="http://metro.mahapps.com/winfx/xaml/controls" Title="Customization" Background="#16213E">
+    <ScrollViewer Padding="30"><StackPanel>
+        <TextBlock Text="🎨 Customization" FontSize="24" FontWeight="Bold" Foreground="White" Margin="0,0,0,5"/>
+        <TextBlock Text="by Voll" FontSize="11" Foreground="#555" Margin="0,0,0,20"/>
+        <Border Background="#1A1A2E" CornerRadius="10" Padding="20" Margin="0,0,0,10"><StackPanel>
+            <TextBlock Text="Paint &amp; Visuals" FontSize="16" FontWeight="SemiBold" Foreground="#00D4FF" Margin="0,0,0,10"/>
+            <CheckBox Content="Glowing Paint" Foreground="White" Margin="0,5"/>
+            <StackPanel Orientation="Horizontal" Margin="20,5,0,5">
+                <TextBlock Text="Intensity:" Foreground="#AAA" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                <mah:NumericUpDown Value="1.0" Minimum="0" Maximum="50" Interval="0.5" Width="150"/>
+            </StackPanel>
+            <CheckBox Content="Custom Headlight Colour" Foreground="White" Margin="0,5"/>
+            <StackPanel Orientation="Horizontal" Margin="20,5,0,5">
+                <TextBlock Text="R:" Foreground="#F88" VerticalAlignment="Center" Width="20"/><mah:NumericUpDown Value="255" Minimum="0" Maximum="255" Width="100" Margin="0,0,10,0"/>
+                <TextBlock Text="G:" Foreground="#8F8" VerticalAlignment="Center" Width="20"/><mah:NumericUpDown Value="255" Minimum="0" Maximum="255" Width="100" Margin="0,0,10,0"/>
+                <TextBlock Text="B:" Foreground="#88F" VerticalAlignment="Center" Width="20"/><mah:NumericUpDown Value="255" Minimum="0" Maximum="255" Width="100"/>
+            </StackPanel>
+            <CheckBox Content="Cleanliness Lock" Foreground="White" Margin="0,5"/>
+        </StackPanel></Border>
+        <Border Background="#1A1A2E" CornerRadius="10" Padding="20" Margin="0,0,0,10"><StackPanel>
+            <TextBlock Text="LOD &amp; Effects" FontSize="16" FontWeight="SemiBold" Foreground="#00D4FF" Margin="0,0,0,10"/>
+            <CheckBox Content="Force LOD Level" Foreground="White" Margin="0,5"/>
+            <StackPanel Orientation="Horizontal" Margin="20,5,0,5">
+                <TextBlock Text="Level:" Foreground="#AAA" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                <mah:NumericUpDown Value="0" Minimum="0" Maximum="5" Interval="1" Width="150"/>
+            </StackPanel>
+            <CheckBox Content="Backfire Time" Foreground="White" Margin="0,5"/>
+        </StackPanel></Border>
+    </StackPanel></ScrollViewer>
+</Page>

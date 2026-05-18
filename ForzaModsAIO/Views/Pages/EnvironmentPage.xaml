@@ -1,0 +1,24 @@
+<Page x:Class="Forza_Mods_AIO.Views.Pages.EnvironmentPage" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mah="http://metro.mahapps.com/winfx/xaml/controls" Title="Environment" Background="#16213E">
+    <ScrollViewer Padding="30"><StackPanel>
+        <TextBlock Text="🌍 Environment" FontSize="24" FontWeight="Bold" Foreground="White" Margin="0,0,0,5"/>
+        <TextBlock Text="by Voll" FontSize="11" Foreground="#555" Margin="0,0,0,20"/>
+        <Border Background="#1A1A2E" CornerRadius="10" Padding="20" Margin="0,0,0,10"><StackPanel>
+            <TextBlock Text="Sun / Lighting" FontSize="16" FontWeight="SemiBold" Foreground="#00D4FF" Margin="0,0,0,10"/>
+            <CheckBox Content="Custom Sun RGB" Foreground="White" Margin="0,5"/>
+            <StackPanel Orientation="Horizontal" Margin="20,5,0,5">
+                <TextBlock Text="R:" Foreground="#F88" VerticalAlignment="Center" Width="20"/><mah:NumericUpDown Value="255" Minimum="0" Maximum="255" Width="100" Margin="0,0,10,0"/>
+                <TextBlock Text="G:" Foreground="#8F8" VerticalAlignment="Center" Width="20"/><mah:NumericUpDown Value="200" Minimum="0" Maximum="255" Width="100" Margin="0,0,10,0"/>
+                <TextBlock Text="B:" Foreground="#88F" VerticalAlignment="Center" Width="20"/><mah:NumericUpDown Value="150" Minimum="0" Maximum="255" Width="100"/>
+            </StackPanel>
+        </StackPanel></Border>
+        <Border Background="#1A1A2E" CornerRadius="10" Padding="20" Margin="0,0,0,10"><StackPanel>
+            <TextBlock Text="Time" FontSize="16" FontWeight="SemiBold" Foreground="#00D4FF" Margin="0,0,0,10"/>
+            <CheckBox Content="Lock Time of Day" Foreground="White" Margin="0,5"/>
+            <StackPanel Orientation="Horizontal" Margin="20,5,0,5">
+                <TextBlock Text="Hour:" Foreground="#AAA" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                <Slider Minimum="0" Maximum="24" Value="12" Width="300" VerticalAlignment="Center"/>
+                <TextBlock Text="12:00" Foreground="#AAA" VerticalAlignment="Center" Margin="10,0,0,0"/>
+            </StackPanel>
+        </StackPanel></Border>
+    </StackPanel></ScrollViewer>
+</Page>

@@ -1,0 +1,25 @@
+<Page x:Class="Forza_Mods_AIO.Views.Pages.SettingsPage" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Settings" Background="#16213E">
+    <ScrollViewer Padding="30"><StackPanel>
+        <TextBlock Text="⚙️ Settings" FontSize="24" FontWeight="Bold" Foreground="White" Margin="0,0,0,5"/>
+        <TextBlock Text="by Voll" FontSize="11" Foreground="#555" Margin="0,0,0,20"/>
+        <Border Background="#1A1A2E" CornerRadius="10" Padding="20" Margin="0,0,0,10"><StackPanel>
+            <TextBlock Text="Theme Color" FontSize="16" FontWeight="SemiBold" Foreground="#00D4FF" Margin="0,0,0,10"/>
+            <WrapPanel>
+                <Button Content="  " Background="#0078D7" Width="40" Height="40" Margin="0,0,8,8" BorderThickness="0" Tag="#0078D7"/>
+                <Button Content="  " Background="#E81123" Width="40" Height="40" Margin="0,0,8,8" BorderThickness="0" Tag="#E81123"/>
+                <Button Content="  " Background="#16C60C" Width="40" Height="40" Margin="0,0,8,8" BorderThickness="0" Tag="#16C60C"/>
+                <Button Content="  " Background="#F7630C" Width="40" Height="40" Margin="0,0,8,8" BorderThickness="0" Tag="#F7630C"/>
+                <Button Content="  " Background="#886CE4" Width="40" Height="40" Margin="0,0,8,8" BorderThickness="0" Tag="#886CE4"/>
+                <Button Content="  " Background="#FF4081" Width="40" Height="40" Margin="0,0,8,8" BorderThickness="0" Tag="#FF4081"/>
+                <Button Content="  " Background="#00B7C3" Width="40" Height="40" Margin="0,0,8,8" BorderThickness="0" Tag="#00B7C3"/>
+                <Button Content="  " Background="#FFB900" Width="40" Height="40" Margin="0,0,8,8" BorderThickness="0" Tag="#FFB900"/>
+            </WrapPanel>
+        </StackPanel></Border>
+        <Border Background="#1A1A2E" CornerRadius="10" Padding="20"><StackPanel>
+            <TextBlock Text="About" FontSize="16" FontWeight="SemiBold" Foreground="#00D4FF" Margin="0,0,0,10"/>
+            <TextBlock Text="Forza Mods EDR v2.5.0.0" Foreground="#AAA"/>
+            <TextBlock Text="Created by Voll" Foreground="#AAA" Margin="0,3,0,0"/>
+            <TextBlock Text="© 2026 Voll. All rights reserved." Foreground="#666" Margin="0,3,0,0"/>
+        </StackPanel></Border>
+    </StackPanel></ScrollViewer>
+</Page>

@@ -1,0 +1,38 @@
+<Page x:Class="Forza_Mods_AIO.Views.Pages.MiscPage" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mah="http://metro.mahapps.com/winfx/xaml/controls" Title="Misc" Background="#16213E">
+    <ScrollViewer Padding="30"><StackPanel>
+        <TextBlock Text="⚙️ Misc Cheats" FontSize="24" FontWeight="Bold" Foreground="White" Margin="0,0,0,5"/>
+        <TextBlock Text="by Voll" FontSize="11" Foreground="#555" Margin="0,0,0,20"/>
+        <Border Background="#1A1A2E" CornerRadius="10" Padding="20" Margin="0,0,0,10"><StackPanel>
+            <TextBlock Text="Name &amp; Identity" FontSize="16" FontWeight="SemiBold" Foreground="#00D4FF" Margin="0,0,0,10"/>
+            <CheckBox Content="Name Changer" Foreground="White" Margin="0,5"/>
+            <StackPanel Orientation="Horizontal" Margin="20,5,0,5">
+                <TextBlock Text="Name:" Foreground="#AAA" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                <TextBox Width="200" Text="Voll"/>
+            </StackPanel>
+        </StackPanel></Border>
+        <Border Background="#1A1A2E" CornerRadius="10" Padding="20" Margin="0,0,0,10"><StackPanel>
+            <TextBlock Text="Multipliers" FontSize="16" FontWeight="SemiBold" Foreground="#00D4FF" Margin="0,0,0,10"/>
+            <CheckBox Content="Prize Scale" Foreground="White" Margin="0,5"/>
+            <CheckBox Content="Sell Factor" Foreground="White" Margin="0,5"/>
+            <CheckBox Content="Skill Score Multiplier" Foreground="White" Margin="0,5"/>
+            <CheckBox Content="Drift Score Multiplier" Foreground="White" Margin="0,5"/>
+            <CheckBox Content="Speed Zone Multiplier" Foreground="White" Margin="0,5"/>
+            <CheckBox Content="Speed Trap Multiplier" Foreground="White" Margin="0,5"/>
+            <CheckBox Content="Danger Sign Multiplier" Foreground="White" Margin="0,5"/>
+        </StackPanel></Border>
+        <Border Background="#1A1A2E" CornerRadius="10" Padding="20" Margin="0,0,0,10"><StackPanel>
+            <TextBlock Text="Time Scales" FontSize="16" FontWeight="SemiBold" Foreground="#00D4FF" Margin="0,0,0,10"/>
+            <CheckBox Content="Mission Time Scale" Foreground="White" Margin="0,5"/>
+            <CheckBox Content="Trailblazer Time Scale" Foreground="White" Margin="0,5"/>
+            <CheckBox Content="Race Time Scale" Foreground="White" Margin="0,5"/>
+        </StackPanel></Border>
+        <Border Background="#1A1A2E" CornerRadius="10" Padding="20" Margin="0,0,0,10"><StackPanel>
+            <TextBlock Text="Other" FontSize="16" FontWeight="SemiBold" Foreground="#00D4FF" Margin="0,0,0,10"/>
+            <CheckBox Content="Skill Tree Wide Edit" Foreground="White" Margin="0,5"/>
+            <CheckBox Content="Skill Tree Perks Cost (Free)" Foreground="White" Margin="0,5"/>
+            <CheckBox Content="Unbreakable Skill Score" Foreground="White" Margin="0,5"/>
+            <CheckBox Content="Remove Build Cap" Foreground="White" Margin="0,5"/>
+            <CheckBox Content="Drone Mode Max Height" Foreground="White" Margin="0,5"/>
+        </StackPanel></Border>
+    </StackPanel></ScrollViewer>
+</Page>

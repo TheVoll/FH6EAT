@@ -1,0 +1,12 @@
+<Page x:Class="Forza_Mods_AIO.Views.Pages.AutoshowPage" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Autoshow" Background="#16213E">
+    <ScrollViewer Padding="30"><StackPanel>
+        <TextBlock Text="🏪 Autoshow (SQL)" FontSize="24" FontWeight="Bold" Foreground="White" Margin="0,0,0,5"/>
+        <TextBlock Text="by Voll" FontSize="11" Foreground="#555" Margin="0,0,0,20"/>
+        <Border Background="#1A1A2E" CornerRadius="10" Padding="20"><StackPanel>
+            <TextBlock Text="SQL Query Execution" FontSize="16" FontWeight="SemiBold" Foreground="#00D4FF" Margin="0,0,0,10"/>
+            <TextBlock Text="Execute SQL queries against the game's internal database." Foreground="#AAA" Margin="0,0,0,10"/>
+            <TextBox Height="120" AcceptsReturn="True" TextWrapping="Wrap" FontFamily="Consolas" Text="-- Enter SQL query here" Background="#0D1117" Foreground="#E6EDF3" BorderBrush="#30363D" Padding="10"/>
+            <Button Content="▶ Execute SQL" Background="#238636" Foreground="White" Padding="12,8" Margin="0,10,0,0" HorizontalAlignment="Left" BorderThickness="0"/>
+        </StackPanel></Border>
+    </StackPanel></ScrollViewer>
+</Page>

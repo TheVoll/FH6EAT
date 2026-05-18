@@ -1,0 +1,17 @@
+<Page x:Class="Forza_Mods_AIO.Views.Pages.SelfVehiclePage" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mah="http://metro.mahapps.com/winfx/xaml/controls" Title="Self Vehicle" Background="#16213E">
+    <ScrollViewer Padding="30"><StackPanel>
+        <TextBlock Text="🚗 Self / Vehicle" FontSize="24" FontWeight="Bold" Foreground="White" Margin="0,0,0,5"/>
+        <TextBlock Text="by Voll" FontSize="11" Foreground="#555" Margin="0,0,0,20"/>
+        <Border Background="#1A1A2E" CornerRadius="10" Padding="20" Margin="0,0,0,10"><StackPanel>
+            <TextBlock Text="Teleportation" FontSize="16" FontWeight="SemiBold" Foreground="#00D4FF" Margin="0,0,0,10"/>
+            <CheckBox Content="Enable Teleport" Foreground="White" Margin="0,5"/>
+            <StackPanel Orientation="Horizontal" Margin="20,5,0,5"><TextBlock Text="X:" Foreground="#AAA" VerticalAlignment="Center" Width="20"/><mah:NumericUpDown Value="0" Width="150" Margin="0,0,10,0"/></StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="20,5,0,5"><TextBlock Text="Y:" Foreground="#AAA" VerticalAlignment="Center" Width="20"/><mah:NumericUpDown Value="0" Width="150" Margin="0,0,10,0"/></StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="20,5,0,5"><TextBlock Text="Z:" Foreground="#AAA" VerticalAlignment="Center" Width="20"/><mah:NumericUpDown Value="0" Width="150" Margin="0,0,10,0"/></StackPanel>
+        </StackPanel></Border>
+        <Border Background="#1A1A2E" CornerRadius="10" Padding="20"><StackPanel>
+            <TextBlock Text="Other" FontSize="16" FontWeight="SemiBold" Foreground="#00D4FF" Margin="0,0,0,10"/>
+            <CheckBox Content="Wall Hack" Foreground="White" Margin="0,5"/>
+        </StackPanel></Border>
+    </StackPanel></ScrollViewer>
+</Page>

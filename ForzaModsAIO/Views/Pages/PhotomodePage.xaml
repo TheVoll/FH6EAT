@@ -1,0 +1,13 @@
+<Page x:Class="Forza_Mods_AIO.Views.Pages.PhotomodePage" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Photomode" Background="#16213E">
+    <ScrollViewer Padding="30"><StackPanel>
+        <TextBlock Text="📸 Photomode Cheats" FontSize="24" FontWeight="Bold" Foreground="White" Margin="0,0,0,5"/>
+        <TextBlock Text="by Voll" FontSize="11" Foreground="#555" Margin="0,0,0,20"/>
+        <Border Background="#1A1A2E" CornerRadius="10" Padding="20"><StackPanel>
+            <TextBlock Text="Photomode Enhancements" FontSize="16" FontWeight="SemiBold" Foreground="#00D4FF" Margin="0,0,0,10"/>
+            <CheckBox Content="No Clip (Free Camera Movement)" Foreground="White" Margin="0,5"/>
+            <CheckBox Content="No Height Limits" Foreground="White" Margin="0,5"/>
+            <CheckBox Content="Increased Zoom Range" Foreground="White" Margin="0,5"/>
+            <CheckBox Content="Enhanced Modifiers (Brightness, etc.)" Foreground="White" Margin="0,5"/>
+        </StackPanel></Border>
+    </StackPanel></ScrollViewer>
+</Page>
